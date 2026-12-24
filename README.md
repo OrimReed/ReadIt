@@ -8,7 +8,7 @@ Built for students, self-directed learners and anyone who wants to read without 
 
 **[Download ReadIt for Android](https://github.com/OrimReed/ReadIt/releases/latest/download/ReadIt.apk)** · [Latest release & installation details](https://github.com/OrimReed/ReadIt/releases/latest)
 
-*Current release: v8.5 · APK approximately 8.3 MB*
+*Current release: v8.6 · APK approximately 8.3 MB*
 
 ---
 
@@ -54,12 +54,13 @@ Your library, notes and reading history are kept on your device. No paid AI serv
 1. Open the **[latest official release](https://github.com/OrimReed/ReadIt/releases/latest)** or [download ReadIt.apk](https://github.com/OrimReed/ReadIt/releases/latest/download/ReadIt.apk).
 2. Open the downloaded APK on your Android device.
 3. If prompted, allow installation from your browser or Files app for this install. You can turn that permission off again afterward.
+4. If Google Play Protect asks to scan ReadIt, tap **Scan** and wait for it to finish. Follow the on-screen instructions to continue installation.
 
 Already using ReadIt? Back up your library and notes in Settings before updating, especially if you are coming from an older debug build. For legacy v4 debug builds, export a backup, uninstall the debug build, install the release APK and restore your backup.
 
 ## What's new
 
-The [v8.5 release](https://github.com/OrimReed/ReadIt/releases/tag/v8.5) improves large-textbook storage, missing-file recovery and the voice picker with live previews. The [release history](https://github.com/OrimReed/ReadIt/releases) has details of every update.
+The [v8.6 release](https://github.com/OrimReed/ReadIt/releases/tag/v8.6) introduces a warmer, easier-to-scan Settings screen, building on v8.5's large-textbook storage, missing-file recovery and voice picker improvements. The [release history](https://github.com/OrimReed/ReadIt/releases) has details of every update.
 
 ## Help improve ReadIt
 
