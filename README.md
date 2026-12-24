@@ -4,7 +4,7 @@
 
 ReadIt is an offline-first reading and study companion for Android. Open your textbooks, lecture slides, novels and documents, listen to them, look up unfamiliar words, capture what matters and review it later, all in one quiet place.
 
-Built for students, self-directed learners and anyone who wants to read without distractions. No ads. No account required.
+Built for students, self-directed learners and anyone who wants to read without distractions. **Free to use. No ads. No account required.**
 
 **[Download ReadIt for Android](https://github.com/OrimReed/ReadIt/releases/latest/download/ReadIt.apk)** · [Latest release & installation details](https://github.com/OrimReed/ReadIt/releases/latest)
 
