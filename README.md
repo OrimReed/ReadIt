@@ -1,45 +1,68 @@
 # ReadIt
 
-An offline-first reading and study app for Android, built by **Orim Reed**.
+### Read. Listen. Understand. Remember.
 
-Designed to give you a quiet place to read books, lecture slides, and documents without ads, accounts, or distractions.
+ReadIt is an offline-first reading and study companion for Android. Open your textbooks, lecture slides, novels and documents, listen to them, look up unfamiliar words, capture what matters and review it later, all in one quiet place.
 
----
+Built for students, self-directed learners and anyone who wants to read without distractions. No ads. No account required.
 
-## Download for Android (v5.8)
+**[Download ReadIt for Android](https://github.com/OrimReed/ReadIt/releases/latest/download/ReadIt.apk)** · [Latest release & installation details](https://github.com/OrimReed/ReadIt/releases/latest)
 
-**[Download ReadIt.apk (v5.8)](https://github.com/OrimReed/ReadIt/releases/latest/download/ReadIt.apk)**
-
-*(Or view all versions on the [Releases page](https://github.com/OrimReed/ReadIt/releases).)*
-
-### How to Install
-1. Tap **Download ReadIt.apk (v5.8)** above on your Android phone.
-2. Open the downloaded **`ReadIt.apk`** file.
-3. If Android asks, allow **"Install unknown apps"** for your browser or Files app, then tap **Install**.
-
-*(Already on v5.0–v5.7? This update installs directly on top with your library and notes intact. Coming from v4 debug builds? Export a backup in Settings first, uninstall v4, install v5.8, and restore.)*
+*Current release: v8.5 · APK approximately 8.3 MB*
 
 ---
 
-## What's New in v5.8
-- **Smooth PDF Read Aloud:** Fixed the 1–3 second pause at the end of wrapped PDF lines so reading aloud flows naturally across sentences.
-- **Update Notifications:** Checks for updates every 6 hours (and on launch) and sends a one-time notification when a new version is ready.
-- **Fixes & Improvements:** Code cleanup and stability improvements across the Reader and Journal.
+## Your reading becomes your study material
+
+1. **Read:** Bring in a PDF, EPUB, PowerPoint, Word document, TXT or Markdown file.
+2. **Listen:** Switch to Voice Read and follow the highlighted text as it is spoken.
+3. **Understand:** Select an unfamiliar word to look it up in the built-in offline dictionary.
+4. **Capture:** Highlight a passage, save a note or create a question-and-answer flashcard.
+5. **Remember:** Review due flashcards with spaced repetition, revisit notes and follow your reading goals.
+
+Whether you are studying anatomy, reviewing a lecture or simply enjoying a novel, your reading and learning tools stay together.
+
+## What makes ReadIt different
+
+| Feature | What you can do |
+| --- | --- |
+| **Offline dictionary** | Look up over 122,000 English and medical terms, tap words inside definitions and save useful definitions as notes. Online lookup is optional. |
+| **Voice Read** | Listen to supported documents with live text highlighting, choose and preview device voices, adjust reading speed, use a sleep timer and control playback from the lock screen. |
+| **PDF Reader mode** | Choose the original page or a screen-fitting text view for text-based PDFs. Read two-column textbook prose in order, resize text, search, highlight and use Voice Read. Switch back to original pages for diagrams. |
+| **Flashcards & recall** | Turn highlights and notes into flashcards. Practice by book or shelf, review on a spaced schedule and export flashcards as Anki-compatible CSV. |
+| **Focus & reading habits** | Use the focus timer, optional Do Not Disturb during study, daily reading goals, reminders, streaks and milestones. |
+| **Library & Journal** | Keep books together in shelves, resume your last page, switch between list and cover-grid views, revisit notes and track reading progress. |
+
+### Made for comfortable reading
+
+- Original PDF pages with pinch-to-zoom, zoom lock, horizontal panning, landscape reading and page or scroll navigation.
+- Paper, sepia and night reading themes; adjustable text in Reader mode and supported reflowable formats.
+- Hands-free auto-scroll with adjustable speed and quick pause/resume.
+- Adaptive layouts for phones and larger screens.
+- Large PDFs selected from the library can be linked rather than copied, keeping storage use low. If a linked PDF moves, find it again without starting over.
+
+### Your reading, your device
+
+Your library, notes and reading history are kept on your device. No paid AI service or internet account is needed for the core reading and study workflow. Update checks, optional online dictionary lookups and downloading some device voices need an internet connection; offline Voice Read depends on the voices available on your device.
+
+**A note about PDFs:** Text-based PDFs support text search, selection and Voice Read. Image-only scanned PDFs can be viewed in their original layout, but text-based study tools are unavailable until the file has selectable text.
 
 ---
 
-## What's Inside
-- **Read almost anything:** PDF, EPUB, PowerPoint (PPTX), Word (DOCX), TXT, and Markdown.
-- **100% offline & private:** Your books, notes, and reading history stay on your phone. Zero ads, zero tracking.
-- **Desk, Library & Shelves:** Open your current book from **Desk**, tap + in **Library** to pick files directly, filter by All | Reading | Finished | Favorites, and browse cover-backed **Shelves** (plus **Unshelved**).
-- **Smooth PDF & Crisp Gestures:** Pinch-to-zoom, swipe past zoomed edges to turn pages, and pre-rendered page caching for fast PDF flipping.
-- **Voice Read & Live PDF Highlighting:** Natural 0.9x default voice speed, auto-selected best device voice, live spoken-text highlighting on PDFs and documents, Audio Settings (When page finishes, Sleep timer with Set confirmation), and lock-screen media controls.
-- **Flashcards, Highlights & Spaced Repetition:** Highlights and margin notes stay in **Notes**; turn any quote or note into a **Flashcard** (Front / Back) that waits 24 hours before entering Review.
-- **Journal & Progress:** Clean 2-tab layout (**Notes** and **Progress**) with compact rows, goal celebrations, and an on-demand Month view calendar.
-- **Automatic Update Alerts:** Checks every 6 hours and notifies you once when a new version is ready.
+## Get ReadIt on Android
 
----
+1. Open the **[latest official release](https://github.com/OrimReed/ReadIt/releases/latest)** or [download ReadIt.apk](https://github.com/OrimReed/ReadIt/releases/latest/download/ReadIt.apk).
+2. Open the downloaded APK on your Android device.
+3. If prompted, allow installation from your browser or Files app for this install. You can turn that permission off again afterward.
 
-## Feedback & Feature Requests
-Have an idea, found a bug, or want to share feedback?  
-Email **Orimreed@gmail.com** or use **Send feedback** inside ReadIt Settings.
+Already using ReadIt? Back up your library and notes in Settings before updating, especially if you are coming from an older debug build. For legacy v4 debug builds, export a backup, uninstall the debug build, install the release APK and restore your backup.
+
+## What's new
+
+The [v8.5 release](https://github.com/OrimReed/ReadIt/releases/tag/v8.5) improves large-textbook storage, missing-file recovery and the voice picker with live previews. The [release history](https://github.com/OrimReed/ReadIt/releases) has details of every update.
+
+## Help improve ReadIt
+
+What would make reading or studying easier for you? Feedback and bug reports are welcome through **Send feedback** in Settings, [GitHub Issues](https://github.com/OrimReed/ReadIt/issues) or **Orimreed@gmail.com**.
+
+Built by **Orim Reed**.
