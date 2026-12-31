@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReadIt — Read better. Remember what you read.</title>
+  <meta name="description" content="Books, PDFs, Word docs, and lecture slides—ready to read, listen to, annotate, and review offline on Android.">
+  <meta name="theme-color" content="#F5F1E8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#13151A" media="(prefers-color-scheme: dark)">
+
+  <!-- Open Graph / WhatsApp link preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ReadIt — Read better. Remember what you read.">
+  <meta property="og:description" content="Books, PDFs, Word docs, and lecture slides—ready to read, listen to, annotate, and review offline on Android.">
+  <meta property="og:url" content="https://orimreed.github.io/ReadIt/">
+  <meta property="og:image" content="https://orimreed.github.io/ReadIt/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="./icon.png">
+  <link rel="apple-touch-icon" href="./icon.png">
+
+  <style>
+    :root {
+      --bg: #F5F1E8;
+      --ink: #17181C;
+      --muted: #5F626B;
+      --rule: #DED7C8;
+      --accent: #BD5B2A;
+      --accent-ink: #FFFFFF;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #13151A;
+        --ink: #EFECE5;
+        --muted: #989DA8;
+        --rule: #2A2E38;
+        --accent: #E08A5A;
+        --accent-ink: #13151A;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 28px 22px 96px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      margin-bottom: 36px;
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      flex-shrink: 0;
+    }
+
+    .brand-word {
+      font-family: Georgia, Cambria, "Times New Roman", serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    h1 {
+      font-family: Georgia, Cambria, "Times New Roman", serif;
+      font-size: clamp(2.1rem, 8vw, 3.1rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+      margin: 0 0 16px;
+    }
+
+    .lead {
+      font-size: 1.06rem;
+      line-height: 1.58;
+      color: var(--muted);
+      margin: 0 0 28px;
+      max-width: 48ch;
+    }
+
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 320px;
+      min-height: 54px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-size: 1.02rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.15s ease, transform 0.08s ease;
+    }
+
+    .cta:hover { opacity: 0.92; }
+    .cta:active { transform: scale(0.99); }
+    .cta:focus-visible,
+    summary:focus-visible,
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    /* Phone mockups immediately below the CTA */
+    .gallery-strip {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      padding: 36px 22px 24px;
+      margin: 0 -22px;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery-strip::-webkit-scrollbar { height: 4px; }
+    .gallery-strip::-webkit-scrollbar-thumb {
+      background: var(--rule);
+      border-radius: 999px;
+    }
+
+    .device {
+      flex: 0 0 70%;
+      max-width: 262px;
+      scroll-snap-align: start;
+      position: relative;
+      padding: 9px;
+      border-radius: 34px;
+      background: linear-gradient(145deg, #272A30 0%, #15171B 100%);
+      box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.10),
+        0 20px 38px rgba(0, 0, 0, 0.22),
+        0 4px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .device::before {
+      content: "";
+      position: absolute;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #0A0B0D;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+      z-index: 2;
+    }
+
+    .device::after {
+      content: "";
+      position: absolute;
+      top: 96px;
+      right: -2px;
+      width: 3px;
+      height: 44px;
+      border-radius: 0 3px 3px 0;
+      background: #2C3038;
+    }
+
+    .device-screen {
+      overflow: hidden;
+      border-radius: 25px;
+      background: #000;
+    }
+
+    .device-screen img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Quiet expandable disclosures */
+    .disclosures {
+      margin: 22px 0 32px;
+      border-top: 1px solid var(--rule);
+    }
+
+    details {
+      border-bottom: 1px solid var(--rule);
+      padding: 18px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 1.25rem;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    .details-body {
+      padding-top: 14px;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .details-body p {
+      margin: 0 0 10px;
+    }
+
+    .details-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .details-body strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .details-body ol {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      color: var(--ink);
+    }
+
+    .details-body li { margin-bottom: 7px; }
+
+    footer {
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      align-items: center;
+    }
+
+    .text-btn {
+      appearance: none;
+      background: none;
+      border: 0;
+      padding: 2px 0;
+      color: var(--ink);
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-decoration: underline;
+      text-decoration-color: var(--rule);
+      text-underline-offset: 4px;
+      cursor: pointer;
+    }
+
+    .text-btn:hover { text-decoration-color: var(--accent); }
+
+    .copy-status {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    @media (min-width: 720px) {
+      .wrap { padding: 40px 24px 80px; }
+      .gallery-strip {
+        margin: 0;
+        padding: 40px 0 28px;
+        gap: 24px;
+      }
+      .device { flex: 0 0 272px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="brand" href="./">
+      <img src="./icon.png" alt="ReadIt" width="34" height="34">
+      <span class="brand-word">ReadIt</span>
+    </a>
+
+    <h1>Read better. Remember what you read.</h1>
+    <p class="lead">
+      Books, PDFs, Word docs, and lecture slides—ready to read, listen to, annotate, and review offline.
+    </p>
+
+    <a class="cta" href="https://github.com/OrimReed/ReadIt/releases/latest/download/ReadIt.apk">
+      Download for Android
+    </a>
+
+    <div class="gallery-strip" aria-label="App previews">
+      <div class="device">
+        <div class="device-screen">
+          <img src="./screens/desk.jpg" alt="ReadIt Reading Desk screen">
+        </div>
+      </div>
+      <div class="device">
+        <div class="device-screen">
+          <img src="./screens/reader.jpg" alt="ReadIt Night Mode reading screen">
+        </div>
+      </div>
+    </div>
+
+    <div class="disclosures">
+      <details>
+        <summary>What's inside</summary>
+        <div class="details-body">
+          <p><strong>Comfortable reading:</strong> Opens PDF, EPUB, DOCX, and PPTX cleanly, with gentle Night Dim for photographed or handwritten notes.</p>
+          <p><strong>Offline Voice Read:</strong> Listen hands-free without data, and double-tap any sentence to jump straight there.</p>
+          <p><strong>Jotter, Sticky Notes &amp; Flashcards:</strong> Write across pages inside each book, pin comments to sentences, and review before you forget.</p>
+          <p><strong>Stay consistent:</strong> Built-in Focus Timer, reading streaks, offline dictionary, and backup &amp; restore when you change phones.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How to install</summary>
+        <div class="details-body">
+          <ol>
+            <li>Tap <strong>Download for Android</strong> above.</li>
+            <li>Open the newest <code>ReadIt.apk</code> from your notifications or Downloads.</li>
+            <li>If prompted, tap <strong>Settings → Allow from this source → Install</strong>.</li>
+          </ol>
+          <p>Nothing starting inside WhatsApp? Tap <strong>⋮ → Open in Chrome</strong>. If Play Protect asks to scan, let it scan or tap <strong>Install anyway</strong>. Updates install in place without losing your books or notes.</p>
+        </div>
+      </details>
+    </div>
+
+    <footer>
+      <span>Made by Orim Reed</span>
+      <a class="text-btn" id="releases-link" href="https://github.com/OrimReed/ReadIt/releases">Release notes</a>
+      <button class="text-btn" id="copy-link-btn" type="button">Copy link</button>
+      <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var relLink = document.getElementById("releases-link");
+      fetch("https://api.github.com/repos/OrimReed/ReadIt/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (data && data.tag_name && relLink) {
+            relLink.textContent = "Release notes (" + data.tag_name + ")";
+          }
+        })
+        .catch(function () {});
+
+      var copyBtn = document.getElementById("copy-link-btn");
+      var statusEl = document.getElementById("copy-status");
+      copyBtn.addEventListener("click", function () {
+        var url = window.location.href.indexOf("http") === 0 ? window.location.href : "https://orimreed.github.io/ReadIt/";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url)
+            .then(function () {
+              statusEl.textContent = "Copied.";
+              setTimeout(function () { statusEl.textContent = ""; }, 2200);
+            })
+            .catch(function () { window.prompt("Copy this link:", url); });
+        } else {
+          window.prompt("Copy this link:", url);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
