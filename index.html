@@ -2,7 +2,14 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ReadIt — An offline reader for Android</title>
 <meta name="description" content="Read your PDFs, textbooks and novels offline. Listen to a chapter, save notes and review flashcards. Free on Android, no ads or sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ReadIt — An offline reader for Android">
+<meta property="og:description" content="Read your PDFs, textbooks and novels offline. Listen to a chapter, write in your Jotter and review flashcards. Free on Android, no ads or sign-up.">
+<meta property="og:url" content="https://orimreed.github.io/ReadIt/">
 <meta property="og:image" content="https://orimreed.github.io/ReadIt/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.png">
 <style>
 *{box-sizing:border-box}html{--ink:#182d32;--rust:#ae401c;--paper:#fcf8ee;--line:#d8d4c7;scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 'Segoe UI',Arial,sans-serif}a{color:inherit;text-underline-offset:5px}a:hover{color:var(--rust)}.wrap{width:min(1140px,89%);margin:auto}nav,footer,.brand,.row,.cta{display:flex;align-items:center}nav,footer{justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:600}.brand{font:bold 32px Georgia;letter-spacing:-1.6px;gap:10px}.row{gap:32px}.brand img{border-radius:23%}nav a,.cta{text-decoration:none}.pill,.cta{border-radius:50px;color:white;background:var(--ink);padding:10px 22px}.pill:hover,.cta:hover{background:#8b351a;color:white}.hero{display:grid;grid-template-columns:49% 51%;align-items:center;padding:48px 0 64px}.tag{display:flex;gap:12px;align-items:center;color:var(--rust);font:bold 12px/1.5 'Segoe UI',sans-serif;letter-spacing:2px;text-transform:uppercase}.tag:before{content:'';width:34px;height:2px;background:currentColor}
@@ -27,30 +34,30 @@ h2{font-size:clamp(41px,4.6vw,66px);letter-spacing:-.05em}.tour{padding:90px 0;d
 <circle cx="290" cy="300" r="264" fill="#f4b47c"/><circle cx="290" cy="300" r="264" fill="url(#hatch)"/>
 <g fill="none" stroke="#253e41" stroke-width="2.5" stroke-linecap="round"><path d="M403 42q15-6 28 7 5-18 25-22M467 64q10-6 20 4 4-12 18-17M384 15q7-3 14 3 4-9 12-10"/></g>
 <g id="waves" fill="none" stroke="#2e5557" stroke-linecap="round" stroke-width="1.7"><path d='M6 368 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(1 1) translate(-290 0)'/><path d='M19 380 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.998214285714286 1) translate(-290 0)'/><path d='M34 392 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.992857142857143 1) translate(-290 0)'/><path d='M15 404 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.983928571428571 1) translate(-290 0)'/><path d='M32 416 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.971428571428571 1) translate(-290 0)'/><path d='M49 428 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.955357142857143 1) translate(-290 0)'/><path d='M34 440 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.935714285714286 1) translate(-290 0)'/><path d='M53 452 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.9125 1) translate(-290 0)'/><path d='M40 464 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.885714285714286 1) translate(-290 0)'/><path d='M61 476 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.855357142857143 1) translate(-290 0)'/><path d='M84 488 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.821428571428571 1) translate(-290 0)'/><path d='M73 500 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.783928571428571 1) translate(-290 0)'/><path d='M98 512 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.742857142857143 1) translate(-290 0)'/><path d='M123 524 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.698214285714286 1) translate(-290 0)'/><path d='M116 536 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.65 1) translate(-290 0)'/><path d='M143 548 q24 -10 48 0 t48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0 48 0' transform='translate(290 0) scale(0.598214285714286 1) translate(-290 0)'/></g></svg>
-<div class="phone back"><img src="assets/6.png" alt="Voice Read highlighting a passage in A Lantern for the Fog"></div><div class="phone front"><img src="assets/1.png" alt="ReadIt Desk with A Lantern for the Fog ready to read"></div>
+<div class="phone back"><img src="assets/6.jpg" alt="Voice Read highlighting a passage in A Lantern for the Fog"></div><div class="phone front"><img src="assets/1.jpg" alt="ReadIt Desk with A Lantern for the Fog ready to read"></div>
 </div></section>
 <div class="formats">PDF<i>✦</i>EPUB<i>✦</i>Word<i>✦</i>PowerPoint<i>✦</i>TXT<i>✦</i>Markdown</div>
 <section class="tour" id="tour">
-<div class="stage"><div class="phone"><img id="preview" src="assets/6.png" alt="Voice Read playback controls and highlighted text"></div><a id="zoom" href="assets/6.png" target="_blank" rel="noopener">View full screenshot ↗</a></div>
+<div class="stage"><div class="phone"><img id="preview" src="assets/6.jpg" alt="Voice Read playback controls and highlighted text"></div><a id="zoom" href="assets/6.jpg" target="_blank" rel="noopener">View full screenshot ↗</a></div>
 <div><div class="tag">Inside ReadIt</div><h2>More than just<br><em>reading.</em></h2>
 <details open name="tour" data-img="6" data-alt="Voice Read with a highlighted passage"><summary>Listen to a passage</summary><p>Listen as ReadIt highlights each sentence. Adjust the playback speed and set a sleep timer.</p></details>
-<details name="tour" data-img="3" data-alt="A Lantern for the Fog in night mode"><summary>Read after dark</summary><p>Switch to night mode or return to the original PDF layout whenever you need to.</p></details>
-<details name="tour" data-img="7" data-alt="A saved note about Mara in the Notebook"><summary>Save an observation</summary><p>Highlight passages and save notes alongside the book title and page number.</p></details>
+<details name="tour" data-img="3" data-alt="A Lantern for the Fog in night mode"><summary>Read after dark</summary><p>Switch to night mode, use gentle Night Dim for photographed scans, or return to the original PDF layout anytime.</p></details>
+<details name="tour" data-img="7" data-alt="A saved note about Mara in the Notebook"><summary>Save an observation</summary><p>Highlight passages, pin sticky notes, or write freely across pages in your built-in Jotter.</p></details>
 <details name="tour" data-img="8" data-alt="Reading milestones in the Journal"><summary>Keep track of your reading</summary><p>Set daily goals, track your progress and build a consistent reading habit.</p></details>
 </div></section></div>
 <section class="dark"><div class="wrap split"><h2>Why I built<br><em>ReadIt.</em></h2><div><p>As a medical student, I wanted a better way to read my textbooks, listen to them and keep track of my reading.</p><p>Most apps I tried either lacked these features or locked them behind subscriptions.</p><p>So I built ReadIt.</p><b>Orim Reed</b></div></div></section>
-<section id="install" class="wrap install split"><div><h2>Bring your own<br><em>books.</em></h2><p>Open a book from your device and pick up where you left off.</p><a class="cta" href="https://github.com/OrimReed/ReadIt/releases/latest/download/ReadIt.apk">Download ReadIt.apk ↓</a></div>
-<div><details open><summary>How do I install ReadIt?</summary><p>1. Download the APK.<br>2. Open the downloaded file.<br>3. Follow the on-screen instructions to install ReadIt.</p></details>
+<section id="install" class="wrap install split"><div><h2>Bring your own<br><em>books.</em></h2><p>Open a book from your device and pick up where you left off.</p><a class="cta" href="https://github.com/OrimReed/ReadIt/releases/latest/download/ReadIt.apk">Download for Android</a></div>
+<div><details open><summary>How do I install ReadIt?</summary><p>1. Download the APK.<br>2. Open the downloaded file.<br>3. Follow the on-screen instructions to install ReadIt.<br><small>Nothing starting inside WhatsApp? Tap ⋮ → Open in Chrome.</small></p></details>
 <details><summary>What works offline?</summary><p>Read your files, use the built-in dictionary, save notes and review flashcards without an internet connection. Online lookups, app updates and downloading new voices require a connection.</p></details>
 <details><summary>Can I listen to scanned pages?</summary><p>You can view a scan, but Voice Read needs selectable text. Try selecting a sentence in the document first.</p></details>
 <details><summary>How do I update ReadIt?</summary><p>Download the latest APK, open it and tap Update.</p></details></div></section></main>
-<footer class="wrap">ReadIt by Orim Reed<div class="row"><a href="https://github.com/OrimReed/ReadIt/releases">Release notes</a><a href="https://wa.me/2347085786191">WhatsApp</a> <a href="mailto:Orimreed@gmail.com?subject=ReadIt%20feedback">email</a></div></footer>
+<footer class="wrap">ReadIt by Orim Reed<div class="row"><a href="https://github.com/OrimReed/ReadIt/releases">Release notes</a><a href="mailto:Orimreed@gmail.com?subject=ReadIt%20feedback">Email</a></div></footer>
 <script>
 const cards=document.querySelectorAll('[data-img]');
 cards.forEach(card=>card.addEventListener('toggle',()=>{
  if(!card.open)return;
  const img=document.getElementById('preview');
- img.src='assets/'+card.dataset.img+'.png';img.alt=card.dataset.alt;
+ img.src='assets/'+card.dataset.img+'.jpg';img.alt=card.dataset.alt;
  document.getElementById('zoom').href=img.src;
 }));
 </script></body></html>
